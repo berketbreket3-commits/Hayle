@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2C8C"/>
+      <stop offset="50%" stop-color="#1D61FF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="35%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#93C5FD" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1D61FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gemTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#BFDBFE" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="gemLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="gemRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="gemCore" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#halo)"/>
+  <rect x="18" y="18" width="476" height="476" rx="98" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4"/>
+  <!-- Outer Crystal Prism -->
+  <g transform="translate(256 256)">
+    <polygon points="0,-148 118,-48 76,124 -76,124 -118,-48" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.7)" stroke-width="3"/>
+    <polygon points="0,-148 118,-48 0,-12" fill="url(#gemTop)"/>
+    <polygon points="0,-148 -118,-48 0,-12" fill="#E0F2FE" fill-opacity="0.92"/>
+    <polygon points="-118,-48 0,-12 -76,124" fill="url(#gemLeft)"/>
+    <polygon points="118,-48 0,-12 76,124" fill="url(#gemRight)"/>
+    <polygon points="0,-12 76,124 -76,124" fill="url(#gemCore)" fill-opacity="0.72"/>
+    <!-- Inner specular star facet -->
+    <polygon points="0,-96 52,-18 0,56 -52,-18" fill="#FFFFFF" fill-opacity="0.32"/>
+    <circle cx="-18" cy="-58" r="10" fill="#FFFFFF" fill-opacity="0.9"/>
+    <circle cx="8" cy="-34" r="5" fill="#FFFFFF" fill-opacity="0.75"/>
+  </g>
+</svg>
